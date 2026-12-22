@@ -1,4 +1,4 @@
-# Sai Gowtham
+# Gowtham
 
 AI/ML Engineer with 5 years of experience building ML and Generative AI systems in insurance and payments.
 
@@ -9,4 +9,3 @@ AI/ML Engineer with 5 years of experience building ML and Generative AI systems 
 
 Currently building public, synthetic-data projects in insurance RAG, payment approval modeling, and LLM evaluation — one tested commit at a time.
 
-📍 Frisco, TX
